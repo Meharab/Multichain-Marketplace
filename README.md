@@ -1,3 +1,3 @@
 # run the following command 
-`cd polyeth`
-`npm run start`
+* `cd polyeth`
+* `npm run start`
