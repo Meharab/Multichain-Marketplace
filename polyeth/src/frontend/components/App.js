@@ -35,6 +35,7 @@ function App() {
       window.location.reload();
     })
     window.ethereum.on('accountsChanged', async function (accounts) {
+      window.location.reload();
       setAccount(accounts[0])
       console.log("event accountsChanged", accounts[0])
       await web3Handler()
