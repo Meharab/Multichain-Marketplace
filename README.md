@@ -1,4 +1,4 @@
-# Run the following command 
+# Run the following Commands 
 * `cd polyeth`
 * `npm install`
 * `npm run start`
