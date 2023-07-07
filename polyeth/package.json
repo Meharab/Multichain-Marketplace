@@ -16,7 +16,7 @@
     "ethereum-waffle": "^4.0.10",
     "ethers": "^5.5.4",
     "hardhat": "^2.12.5",
-    "ipfs-http-client": "^56.0.1",
+    "ipfs-http-client": "^60.0.1",
     "react": "^17.0.2",
     "react-bootstrap": "^2.1.2",
     "react-dom": "^17.0.2",
